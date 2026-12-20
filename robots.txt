@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ayushkushwaha.me/sitemap.xml
